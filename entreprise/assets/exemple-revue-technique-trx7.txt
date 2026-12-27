@@ -1,0 +1,26 @@
+EXEMPLE ILLUSTRATIF, DOSSIER ENTIÈREMENT FICTIF TR-X7
+NOTE DE PRÉPARATION À LA REVUE TECHNIQUE, NON APPROUVÉE
+
+CONSTAT
+Trois unités de révision D dépassent EXG-045 de SPEC-TRX7-001 indice C :
+SN-007 −1,8 dB, SN-009 −1,6 dB, SN-011 −1,9 dB à +85 °C, pour ±1,0 dB.
+SN-002 de révision C reste à −0,4 dB. Source : RE-QUAL-2026-041.
+NC-2026-0187 est ouverte ; la cause et les corrections ne sont pas renseignées.
+
+RAPPROCHEMENTS
+HC-TRX7 décrit quatre changements simultanés entre C et D, dont TIM-2200.
+INC-2023-0412 documente un défaut de joint TIM-2200 sur AMP-K3, autre produit.
+ACT-INC-2023-0412 conserve C5 ouverte au niveau transverse.
+
+HYPOTHÈSE, À VÉRIFIER
+Une résistance thermique élevée du joint pourrait contribuer à l’écart.
+Elle n’est pas démontrée sur TR-X7. Les autres changements restent à examiner.
+
+INVESTIGATIONS À SOUMETTRE À L’INGÉNIEUR
+Définir un protocole de mesure du joint, comparer les facteurs de configuration,
+retrouver PROC-ASM-114 indice B et les relevés d’assemblage, examiner C5.
+Ne pas transposer le couple de serrage AMP-K3 au TR-X7 sans étude.
+
+DÉCISION ATTENDUE
+Vérifier les sources, retenir les investigations et désigner leur responsable.
+Aucun essai exécuté, aucune action corrective approuvée, aucune NC clôturée.

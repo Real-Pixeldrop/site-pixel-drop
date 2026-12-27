@@ -1,0 +1,126 @@
+{
+  "version": "2026-12-05-pro-plus-129",
+  "prices_status": "public",
+  "currency": "EUR",
+  "tiers": [
+    {
+      "id": "equipe",
+      "name": "Équipe",
+      "badge": "Pro+",
+      "tagline": "Une équipe structurée, un premier périmètre gouverné.",
+      "min_seats": 5,
+      "max_seats": 15,
+      "seat_range_label": "5 à 15 sièges",
+      "seat_price_month": 129,
+      "annual_from": 7740,
+      "workspaces": "2 espaces cloisonnés",
+      "agents": "10 maximum",
+      "exchanges_per_user_month": 300,
+      "ai_cap_eur_month": 15,
+      "support_hours": 1,
+      "deployment_modes": "Cloud dédié (UE)",
+      "features": [
+        "Discussions, fichiers et bases SQL lecture seule",
+        "Extractions multi-documents et validation humaine"
+      ],
+      "accompaniment": [
+        "Instance dédiée hébergée en France et sauvegardes",
+        "Maintenance applicative et mises à jour incluses",
+        "300 échanges / siège / mois (plafond IA dur 15 €)"
+      ]
+    },
+    {
+      "id": "organisation",
+      "name": "Organisation",
+      "badge": "Recommandé",
+      "highlight": true,
+      "tagline": "Plusieurs équipes, automatisations et gouvernance complète.",
+      "min_seats": 15,
+      "max_seats": 50,
+      "seat_range_label": "15 à 50 sièges",
+      "seat_price_month": 169,
+      "annual_from": 30420,
+      "workspaces": "Illimités",
+      "agents": "50 maximum",
+      "exchanges_per_user_month": 600,
+      "ai_cap_eur_month": 25,
+      "support_hours": 3,
+      "deployment_modes": "Cloud dédié ou Hybride",
+      "features": [
+        "Automatisations programmées et applications métier",
+        "Gouvernance complète, rôles et journal d’audit",
+        "Connecteurs et outils MCP gouvernés"
+      ],
+      "accompaniment": [
+        "Instance dédiée en France et sauvegardes chiffrées",
+        "Maintenance applicative et mises à jour incluses",
+        "600 échanges / siège / mois (plafond IA dur 25 €)"
+      ]
+    },
+    {
+      "id": "entreprise",
+      "name": "Entreprise",
+      "badge": "Sur mesure",
+      "quote_only": true,
+      "tagline": "Multi-sites, environnements sensibles et grands volumes.",
+      "min_seats": 50,
+      "max_seats": null,
+      "seat_range_label": "50+ sièges (dégressif)",
+      "seat_price_month": null,
+      "annual_from": null,
+      "workspaces": "Selon contrat",
+      "agents": "Selon contrat",
+      "exchanges_per_user_month": null,
+      "ai_cap_eur_month": null,
+      "support_hours": null,
+      "deployment_modes": "Cloud, Local ou Hybride",
+      "features": [
+        "Déploiement on-premise, hybride ou haute capacité",
+        "Clés API client (BYOK), licences éditeurs et SLA"
+      ],
+      "accompaniment": [
+        "Architecture dédiée ou sur votre infrastructure",
+        "Tarif dégressif grands volumes et licences incluses",
+        "Support, réversibilité et sécurité définis au contrat"
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "cloud",
+      "name": "Cloud",
+      "title": "Instance dédiée hébergée en France, plafonds IA inclus.",
+      "intro": "Un serveur isolé par client, maintenance, sauvegardes et enveloppe IA plafonnée dans le tarif par siège. Zéro dépassement automatique.",
+      "cost_title": "Mise en place et intégrations chiffrées à part",
+      "cost": "Cadrage, installation de l’instance, création des premiers agents, raccordements et formation font l’objet d’un devis séparé (à partir de 3 500 € HT). Pour les grands volumes (50+ sièges), un barème dégressif s’applique sur devis.",
+      "detail": "Équipe : 300 échanges / siège / mois (plafond IA dur 15 €) ; Organisation : 600 échanges / siège / mois (plafond IA dur 25 €). Alertes à 80 % et 95 %, arrêt net à 100 % avec recharge prépayée optionnelle ou clés API client (BYOK)."
+    },
+    {
+      "id": "local",
+      "name": "Local",
+      "title": "La plateforme déployée sur votre infrastructure.",
+      "intro": "Abonnement plateforme, maintenance applicative et support inclus dans le tarif par siège. Le serveur local et les modèles hébergés sont qualifiés avec votre IT.",
+      "cost_title": "Sur votre infrastructure ou avec un serveur fourni",
+      "cost": "Installation, matériel GPU éventuel et exploitation du serveur local sont chiffrés selon votre environnement. Répartition des responsabilités IT / Pixel Drop fixée au contrat.",
+      "detail": "Le mode local n’inclut pas de crédits cloud. La capacité dépend du serveur, de la mémoire GPU et des requêtes simultanées. Aucune donnée ne quitte votre réseau."
+    },
+    {
+      "id": "hybride",
+      "name": "Hybride",
+      "title": "Un circuit local pour le sensible, un circuit cloud encadré.",
+      "intro": "Instance dédiée, gouvernance, maintenance et enveloppe cloud plafonnée incluses. Les données sensibles restent sur vos modèles locaux.",
+      "cost_title": "Deux circuits, des règles de routage explicites",
+      "cost": "La qualification du circuit local et les intégrations métier sont chiffrées au devis (dès 3 500 € HT). Aucune bascule vers le cloud n’est autorisée hors périmètre validé.",
+      "detail": "Enveloppe cloud individuelle incluse : 300 échanges / 15 € (Équipe) ou 600 échanges / 25 € (Organisation) par siège et par mois, avec arrêt net à 100 % et circuit local dimensionné séparément."
+    }
+  ],
+  "billing": {
+    "period": "year",
+    "payable_in_advance": true,
+    "minimum_seats": 5,
+    "setup_from_eur": 3500,
+    "monthly_reset": true,
+    "rollover": false,
+    "hard_cap_alerts_pct": [80, 95, 100]
+  }
+}
